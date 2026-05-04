@@ -1,16 +1,32 @@
-# prozsphere
+# ProZSphere
+**Experts. Booked. Solved.**
 
-A new Flutter project.
+A professional services booking platform connecting 
+users with verified experts across Healthcare, Legal, 
+Finance, and Infrastructure.
+
+## Screens
+- Splash & Onboarding
+- Login / Sign Up / OTP Verification
+- Profile Setup
+- Home (Healthcare & Finance)
+- Messages & Chat
+- Book Appointment
+- Help & Support
+
+## Tech Stack
+- Flutter & Dart
+- go_router
+- google_fonts (Poppins)
+- pin_code_fields
+- smooth_page_indicator
+
+## Design
+UI designed in Google Stitch, implemented in Flutter
+via MCP integration with Google Antigravity.
 
 ## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
